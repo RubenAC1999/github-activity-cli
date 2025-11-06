@@ -28,7 +28,7 @@ java -jar github-activity-cli.jar <username>
 
 ![example](https://github.com/RubenAC1999/github-activity-cli/blob/main/assets/example.png)
 
-### Filter by event type 
+### Filter by event type
 ```bash
 java -jar github-activity.jar <username> --type <event_type>
 ```
